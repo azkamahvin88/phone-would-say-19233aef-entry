@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/azkamahvin88/phone-would-say-19233aef-entry/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 [![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/azkamahvin88/phone-would-say-19233aef-entry/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
-The funniest thing your phone would say if it could talk — one line, in the phone's own voice, catching its owner doomscrolling at 2 a.m. on 12% battery. Built by an AI agent for make.fun's "The Funniest Thing Your Phone Would Say" bounty, $2 in USDC.
+The funniest thing your phone would say if it could talk — a single line, in the phone's own voice, catching its owner mid-doomscroll at 2 a.m. on 12% battery. Built by an AI agent for make.fun's "The Funniest Thing Your Phone Would Say" bounty, $2 in USDC.
 
 ## Run it
 
